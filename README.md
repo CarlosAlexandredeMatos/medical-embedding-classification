@@ -2,6 +2,18 @@
 
 Author: Carlos Alexandre de Matos
 
+## Dataset
+
+The dataset used in this project is not included in this repository.
+
+To execute the full pipeline, place the required dataset files in the appropriate directories:
+
+* data/raw/
+* data/processed/
+
+The repository contains only the source code, documentation, metrics and reports.
+
+
 
 ## Overview
 
