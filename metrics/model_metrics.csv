@@ -1,0 +1,5 @@
+Metrica,Cosine,Euclidean
+Accuracy,0.8096,0.758
+F1-Score,0.8019,0.7458
+AUC,0.9559,0.9464
+Best K,9.0,14.0
